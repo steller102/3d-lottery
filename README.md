@@ -14,8 +14,8 @@ This project is a 3D lottery simulation built using [Three.js](https://threejs.o
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Shadow91102/3d-lottery-v1.1-.git
-   cd 3d-lottery-v1.1-
+   git clone https://github.com/steller102/3d-lottery.git
+   cd 3d-lottery
    ```
 
 2. Install dependencies:
