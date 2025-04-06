@@ -564,7 +564,7 @@ function removeBallScene() {
     //   const ball = balls.pop();
     //   scene.remove(ball.sphere);
     //   world.remove(ball.sphereBody);
-    ballCount++;
+    ballCount--;
     //   document.getElementById("ball-count").textContent = balls.length;
     document.getElementById("ball-count").textContent = ballCount;
   }
