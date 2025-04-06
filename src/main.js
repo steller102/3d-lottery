@@ -15,18 +15,11 @@ let holeY;
 let holeRadius;
 let containerCenter;
 let selectedBalls = new Set();
-const displaySlotPosition = new THREE.Vector3(15, 10, 0); // top-right corner of the screen
-const ballSpacing = 4;
-const selectedBallIds = new Set(); // Keep track of which balls are already shown
 let lotteryStartTime;
 let drawnBalls = [];
 let preselectedNumbers = [];
 let leftNumbers = [];
-let isEnd;
-const BALL_RADIUS = 0.4;
 const CIRCLE_RADIUS = 10;
-const NUM_BALLS = 5;
-const angleBetweenBalls = Math.asin((2 * BALL_RADIUS + 0.2) / CIRCLE_RADIUS); // +0.2 safety
 const targetAngles = [];
 const MAX_BALLS = 99;
 const rotationSpeed = 0.5;
